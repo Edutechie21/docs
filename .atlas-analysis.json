@@ -1,0 +1,96 @@
+{
+  "projectType": "frontend",
+  "projectName": "Romans Expository Commentary",
+  "projectDescription": "An interactive verse-by-verse expository commentary on Paul's letter to the Romans, featuring chapter and verse navigation, full-text search, and multi-format export.",
+  "theme": "almond",
+  "primaryColor": "#ef7025",
+  "lightColor": "#eec9bc",
+  "darkColor": "#4fa1ab",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guide",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Using the App",
+            "pages": [
+              "navigation",
+              "search",
+              "export"
+            ]
+          },
+          {
+            "group": "The Commentary",
+            "pages": [
+              "commentary-overview",
+              "how-to-read",
+              "greek-terms"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Commentary",
+        "groups": [
+          {
+            "group": "Chapters 1–5",
+            "pages": [
+              "commentary/chapter-1",
+              "commentary/chapter-2",
+              "commentary/chapter-3",
+              "commentary/chapter-4",
+              "commentary/chapter-5"
+            ]
+          },
+          {
+            "group": "Chapters 6–11",
+            "pages": [
+              "commentary/chapter-6",
+              "commentary/chapter-7",
+              "commentary/chapter-8",
+              "commentary/chapter-9",
+              "commentary/chapter-10",
+              "commentary/chapter-11"
+            ]
+          },
+          {
+            "group": "Chapters 12–16",
+            "pages": [
+              "commentary/chapter-12",
+              "commentary/chapter-13",
+              "commentary/chapter-14",
+              "commentary/chapter-15",
+              "commentary/chapter-16"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Verse-by-verse expository commentary on all 16 chapters of Romans",
+    "Chapter and verse sidebar navigation with expandable lists",
+    "Full-text search across verse text and commentary with inline highlighting",
+    "Export individual chapters or the full commentary as plain text or formatted HTML",
+    "Keyboard shortcut (/) for instant search access",
+    "Greek term annotations throughout the commentary",
+    "Scroll-to-verse with animated highlight on navigation"
+  ],
+  "publicApiSurface": [
+    "Chapter navigation — select any of the 16 chapters from the sidebar",
+    "Verse navigation — expand a chapter to jump directly to a specific verse",
+    "Search — type 2+ characters to search commentary and verse text",
+    "Export: Current Chapter — Plain Text (.txt)",
+    "Export: Current Chapter — HTML (print-ready)",
+    "Export: Full Commentary — Plain Text (.txt)",
+    "Export: Full Commentary — HTML (standalone document)",
+    "Keyboard shortcut: press / to focus the search bar"
+  ]
+}
